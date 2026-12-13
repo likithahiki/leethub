@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/likithahiki/leethub/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
 ## Binary Search
 |  |
 | ------- |
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
