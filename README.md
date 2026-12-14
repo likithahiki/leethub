@@ -30,12 +30,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/likithahiki/leethub/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 ## Array
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/likithahiki/leethub/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
+| [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 ## Binary Search
 |  |
 | ------- |
@@ -52,4 +54,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
