@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/likithahiki/leethub/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
 ## Manacher
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/likithahiki/leethub/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
 ## Binary Search
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
 ## Sorting
 |  |
