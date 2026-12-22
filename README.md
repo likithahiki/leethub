@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
 ## Array
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/likithahiki/leethub/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
 ## Simulation
 |  |
 | ------- |
@@ -77,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/likithahiki/leethub/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
