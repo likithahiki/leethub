@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/likithahiki/leethub/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
 ## Manacher
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
 ## Array
 |  |
 | ------- |
@@ -83,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
