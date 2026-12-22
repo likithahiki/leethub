@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/likithahiki/leethub/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 ## Array
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
