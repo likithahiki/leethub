@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
 ## Manacher
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/likithahiki/leethub/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/likithahiki/leethub/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 ## Greedy
 |  |
 | ------- |
