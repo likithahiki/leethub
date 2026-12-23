@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/likithahiki/leethub/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 ## Math
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/likithahiki/leethub/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/likithahiki/leethub/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 ## Greedy
 |  |
 | ------- |
