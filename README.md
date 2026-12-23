@@ -104,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/likithahiki/leethub/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
