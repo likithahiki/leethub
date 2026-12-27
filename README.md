@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 ## Manacher
 |  |
 | ------- |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 ## Array
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/likithahiki/leethub/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/likithahiki/leethub/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/likithahiki/leethub/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/likithahiki/leethub/tree/master/0110-balanced-binary-tree) |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/likithahiki/leethub/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/likithahiki/leethub/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/likithahiki/leethub/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/likithahiki/leethub/tree/master/0110-balanced-binary-tree) |
@@ -175,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
