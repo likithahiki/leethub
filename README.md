@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/likithahiki/leethub/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/likithahiki/leethub/tree/master/0012-integer-to-roman) |
+| [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/likithahiki/leethub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/likithahiki/leethub/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/likithahiki/leethub/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/likithahiki/leethub/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
@@ -188,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/likithahiki/leethub/tree/master/0021-merge-two-sorted-lists) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
