@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/likithahiki/leethub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/likithahiki/leethub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/likithahiki/leethub/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## String
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/likithahiki/leethub/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/likithahiki/leethub/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Newton's Method
 |  |
@@ -205,4 +208,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/likithahiki/leethub/tree/master/0062-unique-paths) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
