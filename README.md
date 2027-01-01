@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
+| [0190-reverse-bits](https://github.com/likithahiki/leethub/tree/master/0190-reverse-bits) |
 ## Linked List
 |  |
 | ------- |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/likithahiki/leethub/tree/master/0029-divide-two-integers) |
+| [0190-reverse-bits](https://github.com/likithahiki/leethub/tree/master/0190-reverse-bits) |
 ## String Matching
 |  |
 | ------- |
