@@ -84,11 +84,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/likithahiki/leethub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/likithahiki/leethub/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/likithahiki/leethub/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/likithahiki/leethub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## Simulation
 |  |
 | ------- |
