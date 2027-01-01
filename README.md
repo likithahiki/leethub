@@ -231,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
+## Database
+|  |
+| ------- |
+| [0180-consecutive-numbers](https://github.com/likithahiki/leethub/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
