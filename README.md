@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/likithahiki/leethub/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/likithahiki/leethub/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/likithahiki/leethub/tree/master/0096-unique-binary-search-trees) |
 ## Manacher
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 ## Greedy
 |  |
 | ------- |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/likithahiki/leethub/tree/master/0094-binary-tree-inorder-traversal) |
 ## Tree
 |  |
@@ -221,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
