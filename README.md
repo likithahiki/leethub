@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/likithahiki/leethub/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/likithahiki/leethub/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/likithahiki/leethub/tree/master/0065-valid-number) |
+| [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/likithahiki/leethub/tree/master/0093-restore-ip-addresses) |
 ## Dynamic Programming
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/likithahiki/leethub/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/likithahiki/leethub/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/likithahiki/leethub/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/likithahiki/leethub/tree/master/0093-restore-ip-addresses) |
 ## Matrix
 |  |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/likithahiki/leethub/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/likithahiki/leethub/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/likithahiki/leethub/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 ## Greedy
 |  |
 | ------- |
@@ -151,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/likithahiki/leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/likithahiki/leethub/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/likithahiki/leethub/tree/master/0101-symmetric-tree) |
