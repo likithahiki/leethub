@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/likithahiki/leethub/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/likithahiki/leethub/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/likithahiki/leethub/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/likithahiki/leethub/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/likithahiki/leethub/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/likithahiki/leethub/tree/master/0079-word-search) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/likithahiki/leethub/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/likithahiki/leethub/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/likithahiki/leethub/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## Newton's Method
