@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/likithahiki/leethub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/likithahiki/leethub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/likithahiki/leethub/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/likithahiki/leethub/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/likithahiki/leethub/tree/master/0088-merge-sorted-array) |
 ## String
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/likithahiki/leethub/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/likithahiki/leethub/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/likithahiki/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/likithahiki/leethub/tree/master/0055-jump-game) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/likithahiki/leethub/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/likithahiki/leethub/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/likithahiki/leethub/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/likithahiki/leethub/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/likithahiki/leethub/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/likithahiki/leethub/tree/master/0051-n-queens) |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/likithahiki/leethub/tree/master/0094-binary-tree-inorder-traversal) |
 ## Tree
@@ -232,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/likithahiki/leethub/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/likithahiki/leethub/tree/master/0085-maximal-rectangle) |
 ## Database
 |  |
